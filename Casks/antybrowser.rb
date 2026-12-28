@@ -1,6 +1,6 @@
 cask "antybrowser" do
-  version "11.1.9"
-  sha256 "7cbbc6545f9311d91b65acc201ef20b2d4a5acad9683d9da5280b9b48d4a1a79"
+  version "11.2.1"
+  sha256 "4bdc50f1fe38c7ea4071a6205ab68da5d3b29406dc96ca46a0b03cf62046823e"
 
   url "https://d1zi09l4abkqvm.cloudfront.net/mac/Antybrowser-#{version}-macOS-x64.dmg"
   name "Antybrowser"
